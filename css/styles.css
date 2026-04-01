@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; background: #f7f7f7; }
+h1, h2 { color: #333; }
+nav { margin-bottom: 20px; }
+nav a { text-decoration: none; color: white; background: #0077cc; padding: 8px 14px; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 20px; }
+th, td { padding: 10px; text-align: left; border: 1px solid #ddd; }
+th { background: #eeeeee; }
+button { padding: 6px 12px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button.remove { background: #dc3545; }
+img { max-width: 200px; display: block; margin-bottom: 10px; } /* Resimler için ekledim */
